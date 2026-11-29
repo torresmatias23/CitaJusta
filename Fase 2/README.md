@@ -19,3 +19,12 @@ Documentos incorporados no equivalen a entregables aprobados ni al cumplimiento 
 HU-039 a HU-042 están cerradas con PR fusionadas según el estado confirmado del proyecto. HU-043 WhatsApp está formalmente fuera del entregable. Resend V2 con logo está implementado localmente y pendiente de publicación; no confundirlo con una integración nueva ya publicada.
 
 Falta validar documentos y trazabilidad, consolidar evidencias del sistema y completar los entregables técnicos/académicos restantes. No se acredita aquí Docker/despliegue, pruebas dedicadas de seguridad/rendimiento ni Nager.Date. La retrospectiva del 15-10 está pendiente de validación; no se infiere el cierre formal de Sprint 8.
+
+## Actualización documental · 29/11/2026
+
+- **Evidencia audiovisual:** incorporación del [video de presentación de CitaJusta correspondiente a la Fase 2](<Evidencias Grupales/CitaJusta_Video_Presentacion_Fase2.mp4>).
+- **Ubicación:** Evidencias Grupales.
+- **Commit de incorporación:** `1e47023`.
+- Se conservan los cortes documentales históricos y los resultados técnicos previamente registrados.
+
+La incorporación del video al repositorio no constituye validación ni aprobación académica.

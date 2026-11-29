@@ -40,4 +40,14 @@ Las evidencias de migraciones, concurrencia y respaldo/restauración de `02_dock
 
 Pruebas unitarias: ver el documento 06 (comandos exactos y E2E en base aislada).
 
+## Complemento audiovisual · 29/11/2026
+
+| Evidencia | Archivo | Commit | Estado |
+| --- | --- | --- | --- |
+| Video de presentación de CitaJusta — Fase 2 | [CitaJusta_Video_Presentacion_Fase2.mp4](<../Evidencias Grupales/CitaJusta_Video_Presentacion_Fase2.mp4>) | `1e47023` | Incorporado en main |
+
+El video complementa la presentación final del proyecto registrada en el entregable número 12.
+
+Esta incorporación documental posterior no modifica el corte original del 17-10-2026, los catorce entregables históricos, los resultados de pruebas ni las condiciones de validación académica.
+
 Volver a [Evidencias Proyecto](<README.md>).

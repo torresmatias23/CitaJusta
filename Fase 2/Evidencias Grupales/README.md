@@ -9,6 +9,16 @@ Esta carpeta está destinada a los entregables grupales oficiales correspondient
 
 La presencia de estas guías se verificó al 16-10-2026; no acredita que todos sus apartados estén completos, evaluados o aprobados. Los formularios oficiales se conservan sin cambios en esta revisión.
 
+## Evidencia audiovisual
+
+- [Video de presentación de CitaJusta — Fase 2](<CitaJusta_Video_Presentacion_Fase2.mp4>).
+
+**Fecha de incorporación al repositorio:** 29/11/2026.
+
+**Commit:** `1e47023`.
+
+El video se conserva como evidencia grupal de presentación de la Fase 2, sin sustituir los formularios oficiales ni acreditar aprobación académica.
+
 ## Pendientes y evidencia relacionada
 
 - Revisar contenido, firmas/validaciones y correspondencia con la pauta docente antes de la entrega.
