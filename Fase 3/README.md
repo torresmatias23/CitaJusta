@@ -13,6 +13,7 @@ Diarios de reflexión de Fase 3 correspondientes a cada integrante del equipo.
 ### Evidencias Grupales
 
 - Presentación final del proyecto en español.
+- [Video promocional final de CitaJusta](<Evidencias Grupales/CitaJusta_Final_V4.mp4>).
 - Material gráfico de difusión (flyer, tríptico e imágenes del Panel de gestión para el video, con datos de ejemplo).
 - Registro de la reunión de coordinación final del 19/11/2026.
 - Guion de la demo con dos casos de uso (Web y Desktop) y guía de preguntas para la defensa.
@@ -45,10 +46,6 @@ Consolidación final de Product Vision, Product Backlog, Sprint Backlogs, Defini
 
 - Modelo entidad-relación (versión F3.2 conservada y ediciones F3.3).
 
-#### Evidencia audiovisual
-
-Video final de CitaJusta, conservado fuera del repositorio como material de apoyo para la presentación.
-
 ## Estado documental (F3.3)
 
 - Los nueve sprints se consideran terminados y revisados **según confirmación del equipo**; esta declaración no constituye aprobación docente ni evidencia de que todas las verificaciones RNF estén cerradas.
@@ -69,6 +66,12 @@ Video final de CitaJusta, conservado fuera del repositorio como material de apoy
 Consulte `CONTROL_DE_CAMBIOS_F3.md` para la distinción entre revisión F3.2 histórica y cierre F3.3, y `Evidencias Proyecto/Evidencias de documentación/REGISTRO_TECNICO_F3_20261109.md` para los resultados de pruebas fechados.
 
 La existencia de una carpeta no acredita por sí sola la entrega de sus documentos.
+
+## Actualización 29/11/2026
+
+- **Video promocional:** versión final V4 incorporada en [Evidencias Grupales](<Evidencias Grupales/CitaJusta_Final_V4.mp4>).
+- **Diarios de reflexión:** 3 de 3 incorporados, incluyendo el diario de SEPULVEDA_BASTIAN.
+- **Estado documental:** ambas evidencias se encuentran en el repositorio, pendientes de la validación académica correspondiente.
 
 ## Trazabilidad
 

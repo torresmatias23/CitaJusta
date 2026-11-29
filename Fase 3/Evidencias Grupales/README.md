@@ -9,6 +9,7 @@ Reunir la evidencia de cierre, validación y presentación del proyecto CitaJust
 | Evidencia | Ubicación | Estado |
 | --- | --- | --- |
 | Presentación final en español | [CitaJusta_Presentacion_Final_Fase3_2026.pptx](<CitaJusta_Presentacion_Final_Fase3_2026.pptx>) | Incorporada |
+| Video promocional final de CitaJusta | [CitaJusta_Final_V4.mp4](<CitaJusta_Final_V4.mp4>) | Incorporado |
 | Flyer de difusión | [Material Grafico/Flyer_CitaJusta.png](<Material Grafico/Flyer_CitaJusta.png>) | Incorporado |
 | Tríptico (caras exterior e interior) | [Material Grafico/](<Material Grafico/>) | Incorporado |
 | Imágenes del Panel de gestión para el video (versión gráfica, datos de ejemplo) | [Material Grafico/Panel de Gestion Video/](<Material Grafico/Panel de Gestion Video/README.md>) | Incorporadas |
@@ -20,7 +21,7 @@ Reunir la evidencia de cierre, validación y presentación del proyecto CitaJust
 ## Pendiente
 
 - Planilla oficial de evaluación Fase 3: pendiente de entrega o confirmación por el docente.
-- Video introductorio y video de contingencia: se gestionan fuera del repositorio.
+- Video de contingencia: se gestiona fuera del repositorio.
 
 La presentación en inglés es opcional según el instructivo de Duoc UC.
 

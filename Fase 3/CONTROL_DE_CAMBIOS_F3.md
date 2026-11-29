@@ -104,3 +104,28 @@ Conclusión: el esquema actual tiene **44 tablas de negocio**. La cifra de 42 mo
 | 24/11/2026 | Ejecución local de suites | API unitarias 1107/1107, Web 172/172, Desktop 236/236, client-core 6/6, E2E reports 16/16 sobre PostgreSQL 18 Docker; `tsc` y `vite build` Desktop PASS. |
 
 El E2E de reportes fallaba antes con `429` en el registro de usuarios de prueba (7 registros contra el límite de 5 por 15 minutos de CJ-SEC-02). Se corrigió en la propia prueba, que restablece la cuota de su ejecución, sin relajar el límite productivo.
+
+## Complemento documental y audiovisual · 29/11/2026
+
+| Evidencia | Ubicación | Commit | Estado |
+| --- | --- | --- | --- |
+| Video promocional final V4 | [CitaJusta_Final_V4.mp4](<Evidencias Grupales/CitaJusta_Final_V4.mp4>) | `c1f0e54` | Incorporado en main |
+| Diario de reflexión individual SEPULVEDA_BASTIAN | [SEPULVEDA_BASTIAN_3.1_APT122_DiarioReflexionFase3.docx](<Evidencias Individuales/SEPULVEDA_BASTIAN_3.1_APT122_DiarioReflexionFase3.docx>) | `0b5a718` | Incorporado en main |
+
+### Evidencia audiovisual
+
+- Video promocional orientado al contexto, uso y propuesta de valor de CitaJusta.
+- Presentación de las plataformas Web y Desktop, administración institucional, lista de espera, reasignación, reportes y apoyo a la toma de decisiones.
+- Incorporación de material gráfico complementario del Panel de gestión con datos de ejemplo para la presentación.
+- Corrección de silencios innecesarios, errores de narración e inestabilidad visual durante la producción.
+- Identidad visual original y eslogan: «Cada cita importa, Cada cupo cuenta».
+
+### Evidencias individuales
+
+- Se incorpora el diario de reflexión de SEPULVEDA_BASTIAN.
+- Se completa la incorporación de los tres diarios individuales del equipo.
+- Cada documento conserva su carácter individual y la autoría correspondiente.
+
+### Alcance de la actualización
+
+Esta actualización registra las evidencias incorporadas al repositorio. No modifica los resultados técnicos históricos, los estados RNF, las pruebas previamente documentadas ni constituye aprobación o validación académica por parte del docente.
